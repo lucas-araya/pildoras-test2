@@ -17,4 +17,4 @@ else:
     st.caption(f"{valor} °F convertidos a Celsius")
 
 st.caption("Creado con Streamlit - conversor de temperatura")
-
+# comentario de agregar cosas
