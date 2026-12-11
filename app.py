@@ -16,5 +16,5 @@ else:
     st.success(f"**{round(resultado, 2)} °C**")
     st.caption(f"{valor} °F convertidos a Celsius")
 
-st.caption("Made with Streamlit")
+st.caption("Creado con Streamlit - conversor de temperatura")
 
